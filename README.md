@@ -1,8 +1,8 @@
 # 🎭 Playwright E2E + API
 
-[![Testes Playwright](https://github.com/Dev-Haian/playwright-e2e-api/actions/workflows/playwright.yml/badge.svg)](https://github.com/Dev-Haian/playwright-e2e-api/actions/workflows/playwright.yml)
-[![Relatório](https://img.shields.io/badge/relatório-online-2EAD33?logo=playwright&logoColor=white)](https://dev-haian.github.io/playwright-e2e-api/)
-[![Health check](https://img.shields.io/badge/health_check-online-1f9d55)](https://dev-haian.github.io/playwright-e2e-api/health/)
+[![Testes Playwright](https://github.com/HaianVBSantos/playwright-e2e-api/actions/workflows/playwright.yml/badge.svg)](https://github.com/HaianVBSantos/playwright-e2e-api/actions/workflows/playwright.yml)
+[![Relatório](https://img.shields.io/badge/relatório-online-2EAD33?logo=playwright&logoColor=white)](https://haianvbsantos.github.io/playwright-e2e-api/)
+[![Health check](https://img.shields.io/badge/health_check-online-1f9d55)](https://haianvbsantos.github.io/playwright-e2e-api/health/)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
 
 Projeto de automação de testes com **Playwright + TypeScript**. Ele cobre três camadas:
@@ -13,7 +13,7 @@ Projeto de automação de testes com **Playwright + TypeScript**. Ele cobre trê
 
 Tudo roda sozinho no GitHub Actions a cada push e todo dia útil às 8h. Os relatórios são publicados online.
 
-> 👉 **[Relatório dos testes](https://dev-haian.github.io/playwright-e2e-api/)** · **[Painel de health check](https://dev-haian.github.io/playwright-e2e-api/health/)**
+> 👉 **[Relatório dos testes](https://haianvbsantos.github.io/playwright-e2e-api/)** · **[Painel de health check](https://haianvbsantos.github.io/playwright-e2e-api/health/)**
 
 ---
 
@@ -140,4 +140,4 @@ npm run test:ui       # modo visual do Playwright, para depurar
 
 ---
 
-Feito por **Haian Vilas Boas**, QA. [LinkedIn](https://www.linkedin.com/in/haian-vilas-boas-806647221/) · [Portfólio](https://dev-haian.github.io/)
+Feito por **Haian Vilas Boas**. [LinkedIn](https://www.linkedin.com/in/haian-vilas-boas-806647221/) · [Portfólio](https://haianvbsantos.github.io/)
